@@ -89,7 +89,7 @@ export const content: Record<Lang, Content> = {
       skills: 'Навыки', download: 'Скачать резюме · PDF',
     },
     status: { title: 'Открыт к стажировке', sub: 'Part-time · Алматы или удалённо',
-      langs: 'Русский — родной · английский — C1 · казахский — B1' },
+      langs: 'Русский — свободно · английский — C1 · казахский — B1' },
     counter: { label: 'Опыт', unit: 'мес.', sub: 'бэкенд-стажировки в Goodbridge Software' },
     jobs: [
       {
@@ -199,7 +199,7 @@ export const content: Record<Lang, Content> = {
       skills: 'Skills', download: 'Download CV · PDF',
     },
     status: { title: 'Open to internships', sub: 'Part-time · Almaty or remote',
-      langs: 'Russian — native · English — C1 · Kazakh — B1' },
+      langs: 'Russian — fluent · English — C1 · Kazakh — B1' },
     counter: { label: 'Experience', unit: 'mo.', sub: 'backend internship at Goodbridge Software' },
     jobs: [
       {
