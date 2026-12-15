@@ -97,8 +97,8 @@ ul.clean li::marker { color: var(--ink, var(--accent)); }
 
 /* hero */
 .hero { min-height: 340px; justify-content: space-between; }
-.hero h1 .w { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: .08em; }
-.hero h1 .w span { display: inline-block; transform: translateY(105%); animation: up 1s var(--ease) forwards; }
+.hero h1 .w { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: .26em; margin-bottom: -.18em; }
+.hero h1 .w span { display: inline-block; transform: translateY(130%); animation: up 1s var(--ease) forwards; }
 @keyframes up { to { transform: none; } }
 .lead { margin-top: 14px; font-size: 17px; line-height: 1.6; max-width: 580px; }
 .ticker { margin-top: 18px; overflow: hidden; max-width: 640px;
