@@ -60,7 +60,7 @@ type Content = {
     copied: string;
   };
   hero: { label: string; first: string; last: string; lead: string; skills: string; download: string };
-  status: { title: string; sub: string };
+  status: { title: string; sub: string; langs: string };
   counter: { label: string; unit: string; sub: string };
   jobs: Job[];
   projects: Project[];
@@ -88,7 +88,8 @@ export const content: Record<Lang, Content> = {
       lead: 'Студент 3 курса, «Информационные системы». Собираю продукты вместе с ИИ: от требований и бэкенда до тестов и деплоя.',
       skills: 'Навыки', download: 'Скачать резюме · PDF',
     },
-    status: { title: 'Открыт к стажировке', sub: 'Part-time · Алматы или удалённо' },
+    status: { title: 'Открыт к стажировке', sub: 'Part-time · Алматы или удалённо',
+      langs: 'Русский — родной · английский — C1 · казахский — B1' },
     counter: { label: 'Опыт', unit: 'мес.', sub: 'бэкенд-стажировки в Goodbridge Software' },
     jobs: [
       {
@@ -197,7 +198,8 @@ export const content: Record<Lang, Content> = {
       lead: 'Third-year Information Systems student. I build products together with AI: from requirements and backend to tests and deployment.',
       skills: 'Skills', download: 'Download CV · PDF',
     },
-    status: { title: 'Open to internships', sub: 'Part-time · Almaty or remote' },
+    status: { title: 'Open to internships', sub: 'Part-time · Almaty or remote',
+      langs: 'Russian — native · English — C1 · Kazakh — B1' },
     counter: { label: 'Experience', unit: 'mo.', sub: 'backend internship at Goodbridge Software' },
     jobs: [
       {

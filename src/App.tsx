@@ -121,6 +121,7 @@ export default function App() {
           <section className="card reveal">
             <div className="status"><span className="dot" aria-hidden="true"></span>{t.status.title}</div>
             <p className="muted">{t.status.sub}</p>
+            <p className="langs">{t.status.langs}</p>
           </section>
 
           <section className="card c-sun reveal">
