@@ -122,7 +122,10 @@ ul.clean li::marker { color: var(--ink, var(--accent)); }
 .dot { width: 10px; height: 10px; border-radius: 50%; background: #4ade80; position: relative; flex: none; }
 .dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: #4ade80; animation: ping 2s infinite; }
 @keyframes ping { to { transform: scale(2.8); opacity: 0; } }
-.langs { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+.langs { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line); display: grid; gap: 4px; font-size: 13.5px; }
+.langs div { display: flex; justify-content: space-between; gap: 12px; }
+.langs dt { color: var(--muted); }
+.langs dd { margin: 0; font-weight: 600; }
 .big { font: 650 64px/1 var(--display); color: var(--ink); letter-spacing: -.03em; }
 .big small { font-size: 22px; margin-left: 6px; }
 

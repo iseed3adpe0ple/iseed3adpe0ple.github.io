@@ -60,7 +60,7 @@ type Content = {
     copied: string;
   };
   hero: { label: string; first: string; last: string; lead: string; skills: string; download: string };
-  status: { title: string; sub: string; langs: string };
+  status: { title: string; sub: string; langsLabel: string; langs: [string, string][] };
   counter: { label: string; unit: string; sub: string };
   jobs: Job[];
   projects: Project[];
@@ -89,7 +89,8 @@ export const content: Record<Lang, Content> = {
       skills: 'Навыки', download: 'Скачать резюме · PDF',
     },
     status: { title: 'Открыт к стажировке', sub: 'Part-time · Алматы или удалённо',
-      langs: 'Русский — свободно · английский — C1 · казахский — B1' },
+      langsLabel: 'Языки',
+      langs: [['Русский', 'свободно'], ['Английский', 'C1'], ['Казахский', 'B1']] },
     counter: { label: 'Опыт', unit: 'мес.', sub: 'бэкенд-стажировки в Goodbridge Software' },
     jobs: [
       {
@@ -199,7 +200,8 @@ export const content: Record<Lang, Content> = {
       skills: 'Skills', download: 'Download CV · PDF',
     },
     status: { title: 'Open to internships', sub: 'Part-time · Almaty or remote',
-      langs: 'Russian — fluent · English — C1 · Kazakh — B1' },
+      langsLabel: 'Languages',
+      langs: [['Russian', 'fluent'], ['English', 'C1'], ['Kazakh', 'B1']] },
     counter: { label: 'Experience', unit: 'mo.', sub: 'backend internship at Goodbridge Software' },
     jobs: [
       {

@@ -121,7 +121,9 @@ export default function App() {
           <section className="card reveal">
             <div className="status"><span className="dot" aria-hidden="true"></span>{t.status.title}</div>
             <p className="muted">{t.status.sub}</p>
-            <p className="langs">{t.status.langs}</p>
+            <dl className="langs" aria-label={t.status.langsLabel}>
+              {t.status.langs.map(([name, level]) => <div key={name}><dt>{name}</dt><dd>{level}</dd></div>)}
+            </dl>
           </section>
 
           <section className="card c-sun reveal">
